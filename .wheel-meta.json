@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1046,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-112",
+  "project": "mortgage-broker-central-coast-documents-needed-8584bdee197b36a3",
+  "parent_t1_ref": "financebrokercentralcoast-155",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast documents needed",
+  "intended_url": "http://mortgage-broker-central-coast-documents-needed-8584bdee197b36a3.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "781d3d6fc3123f28",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/financebrokercentralcoast-155/",
+      "anchor": "the mortgage broker central coast quotes explained overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
